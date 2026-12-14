@@ -1,0 +1,45 @@
+{
+  "name": "papeleria-chopo",
+  "version": "1.0.0",
+  "description": "Sistema de Punto de Venta e Inventario - Papelería Chopo",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . PapeleriaChopoPOS --platform=win32 --arch=x64 --out=dist --overwrite --no-asar",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "icon": "vista/img/LOGOPAPELERIA.ico"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "build": {
+    "appId": "com.papeleriachopo.pos",
+    "productName": "Papeleria Chopo POS",
+    "files": [
+      "main.js",
+      "src/**/*",
+      "vista/**/*",
+      "package.json",
+      "!dist/**/*"
+    ],
+    "win": {
+      "target": "dir",
+      "icon": "vista/img/LOGOPAPELERIA.ico"
+    }
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "electron": "^45.3.2",
+    "electron-builder": "^26.18.0",
+    "electron-winstaller": "^5.4.4",
+    "tailwindcss": "^4.3.5"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}
